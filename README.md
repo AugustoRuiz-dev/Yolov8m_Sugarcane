@@ -77,8 +77,10 @@ All other hyperparameters are identical between arms.
 
 ## Dataset access
 
-`[DATASET_ACCESS_INFO]` — annotated images and per-fold metrics available upon reasonable request to the corresponding author. Raw images are not included in this repository.
+The annotated image dataset (2,464 images, 2,665 instances) and the per-fold metrics are **not included in this repository**. They are available upon reasonable request to the corresponding author: Fabricio Ruiz, fruizs5@upao.edu.pe, Universidad Privada Antenor Orrego, Trujillo, Perú. Raw field photographs remain subject to access agreements with the sampled farms in Santiago de Cao, Ascope, La Libertad.
 
 ## License
 
-Code and configuration files: MIT License (CC-BY 4.0 for documentation/notebooks). Dataset images subject to `[DATASET_ACCESS_INFO]`. Cite the manuscript submitted to *Computers and Electronics in Agriculture*.
+- **Code and configuration files:** MIT License.
+- **Notebooks and documentation:** CC-BY 4.0.
+- **Dataset images:** subject to the access terms above; not covered by the MIT license. Do not redistribute without permission from the corresponding author.

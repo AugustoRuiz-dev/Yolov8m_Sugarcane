@@ -1,0 +1,15 @@
+path: /content/drive/MyDrive/10mo Ciclo/TALLER/PRUEBA 1/Resultados Tesis II/kfold/fold_1
+train: /content/drive/MyDrive/10mo Ciclo/TALLER/PRUEBA 1/Resultados Tesis II/kfold/fold_1/train.txt
+val: /content/drive/MyDrive/10mo Ciclo/TALLER/PRUEBA 1/Resultados Tesis II/kfold/fold_1/val.txt
+test: /content/drive/MyDrive/10mo Ciclo/TALLER/PRUEBA 1/Resultados Tesis II/kfold/fold_1/test.txt
+nc: 9
+names:
+- AmarillamientoAvanzado
+- AmarillamientoInicial
+- CogolleroAvanzado
+- CogolleroInicial
+- PodredumbreRojaAvanzado
+- PodredumbreRojaInicial
+- RoyaAvanzado
+- RoyaInicial
+- Saludable

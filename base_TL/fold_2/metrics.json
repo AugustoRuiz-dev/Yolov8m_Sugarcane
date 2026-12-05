@@ -1,0 +1,262 @@
+{
+  "fold": 2,
+  "model": "yolov8m.pt",
+  "epochs_max": 50,
+  "imgsz": 640,
+  "batch": 16,
+  "patience": 0,
+  "seed": 0,
+  "freeze": null,
+  "ultralytics": "8.4.162",
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA L4",
+  "minutes": 21.5,
+  "n_images": {
+    "train": 1715,
+    "val": 237,
+    "test": 446
+  },
+  "test_instances": {
+    "AmarillamientoAvanzado": 57,
+    "AmarillamientoInicial": 40,
+    "CogolleroAvanzado": 19,
+    "CogolleroInicial": 89,
+    "PodredumbreRojaAvanzado": 84,
+    "PodredumbreRojaInicial": 38,
+    "RoyaAvanzado": 61,
+    "RoyaInicial": 26,
+    "Saludable": 68
+  },
+  "map50": 0.8135102842204321,
+  "map50_95": 0.6985413271790007,
+  "per_class": {
+    "AmarillamientoAvanzado": {
+      "mAP50": 0.8847833928327248,
+      "mAP50_95": 0.8455040631589636,
+      "P": 0.8375888782063832,
+      "R": 0.8070175438596491,
+      "F1": 0.8220190681307387,
+      "instances": null
+    },
+    "AmarillamientoInicial": {
+      "mAP50": 0.9012422446255557,
+      "mAP50_95": 0.8867689409020929,
+      "P": 0.8687059420468347,
+      "R": 0.85,
+      "F1": 0.8592511757542852,
+      "instances": null
+    },
+    "CogolleroAvanzado": {
+      "mAP50": 0.6648054029304029,
+      "mAP50_95": 0.3240678266178266,
+      "P": 0.7443444883991326,
+      "R": 0.6842105263157895,
+      "F1": 0.7130118601270103,
+      "instances": null
+    },
+    "CogolleroInicial": {
+      "mAP50": 0.6590287776373053,
+      "mAP50_95": 0.2893786760354528,
+      "P": 0.7429042894721722,
+      "R": 0.649372563241498,
+      "F1": 0.6929967437975657,
+      "instances": null
+    },
+    "PodredumbreRojaAvanzado": {
+      "mAP50": 0.8930712054358966,
+      "mAP50_95": 0.8232253188673548,
+      "P": 0.8232933459233326,
+      "R": 0.8319956268988852,
+      "F1": 0.8276216113435465,
+      "instances": null
+    },
+    "PodredumbreRojaInicial": {
+      "mAP50": 0.5688436445133378,
+      "mAP50_95": 0.4686919037847993,
+      "P": 0.8885042956238491,
+      "R": 0.4473684210526316,
+      "F1": 0.5950997559417708,
+      "instances": null
+    },
+    "RoyaAvanzado": {
+      "mAP50": 0.9568989450766098,
+      "mAP50_95": 0.9124909155559637,
+      "P": 0.9137259961153072,
+      "R": 0.8681250595318218,
+      "F1": 0.8903420207423467,
+      "instances": null
+    },
+    "RoyaInicial": {
+      "mAP50": 0.7980638724682894,
+      "mAP50_95": 0.7495511929779256,
+      "P": 0.6675329968490716,
+      "R": 0.7692307692307693,
+      "F1": 0.7147826702982119,
+      "instances": null
+    },
+    "Saludable": {
+      "mAP50": 0.994855072463768,
+      "mAP50_95": 0.9871931067106277,
+      "P": 0.990587850685934,
+      "R": 0.9852941176470589,
+      "F1": 0.9879338927486041,
+      "instances": null
+    }
+  },
+  "cm_conf": 0.25,
+  "class_names": [
+    "AmarillamientoAvanzado",
+    "AmarillamientoInicial",
+    "CogolleroAvanzado",
+    "CogolleroInicial",
+    "PodredumbreRojaAvanzado",
+    "PodredumbreRojaInicial",
+    "RoyaAvanzado",
+    "RoyaInicial",
+    "Saludable"
+  ],
+  "confusion_matrix_rows_pred_cols_true": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "recall_at_cm_conf": {
+    "AmarillamientoAvanzado": NaN,
+    "AmarillamientoInicial": NaN,
+    "CogolleroAvanzado": NaN,
+    "CogolleroInicial": NaN,
+    "PodredumbreRojaAvanzado": NaN,
+    "PodredumbreRojaInicial": NaN,
+    "RoyaAvanzado": NaN,
+    "RoyaInicial": NaN,
+    "Saludable": NaN
+  },
+  "precision_at_cm_conf": {
+    "AmarillamientoAvanzado": NaN,
+    "AmarillamientoInicial": NaN,
+    "CogolleroAvanzado": NaN,
+    "CogolleroInicial": NaN,
+    "PodredumbreRojaAvanzado": NaN,
+    "PodredumbreRojaInicial": NaN,
+    "RoyaAvanzado": NaN,
+    "RoyaInicial": NaN,
+    "Saludable": NaN
+  }
+}
